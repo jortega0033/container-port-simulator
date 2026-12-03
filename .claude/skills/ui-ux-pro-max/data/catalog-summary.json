@@ -3,10 +3,10 @@
   "verifiedAt": "2026-11-01",
   "counts": {
     "styles": {
-      "total": 88,
-      "searchable": 79,
+      "total": 87,
+      "searchable": 78,
       "active": 50,
-      "supplemental": 29,
+      "supplemental": 28,
       "deprecated": 9
     },
     "products": 192,
@@ -20,7 +20,7 @@
     "motionPresets": 17,
     "chartTypes": 25,
     "stacks": 22,
-    "stackGuidelines": 1278
+    "stackGuidelines": 1273
   },
   "snapshots": {
     "google-fonts.csv": {

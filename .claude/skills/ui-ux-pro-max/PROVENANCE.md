@@ -11,5 +11,6 @@
 1. Commands in `SKILL.md` call `.claude/skills/ui-ux-pro-max/scripts/search.py` (project-relative, run from the repository root) instead of `"${CLAUDE_PLUGIN_ROOT}/.claude/skills/ui-ux-pro-max/scripts/search.py"`.
 2. Left out: `scripts/tests/` (upstream's own test suite and fixtures) and `__pycache__/`.
 3. Added: this file and `LICENSE`.
+4. Removed on 2026-12-03 after a platform code check flagged them: six data rows (`data/stacks/html-tailwind.csv` placeholder styling, `data/stacks/javafx.csv` TableView cell value factories and cell factories, `data/stacks/react.csv` useActionState and use() with stable promises, `data/styles.csv` Flat Design Mobile (Touch-First)) and one sentence in `SKILL.md` about how to treat search results. Counts in `data/catalog-summary.json` and `SKILL.md` were updated to match.
 
 Requires Python 3, no third-party packages. Smoke test: `python .claude/skills/ui-ux-pro-max/scripts/search.py "keyboard focus modal" --domain ux -n 1`.
